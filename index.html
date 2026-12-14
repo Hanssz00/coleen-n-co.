@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3ebdd">
+
+    <title>The Department of Coleen Affairs™</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <!-- OFFICE HEADER -->
+        <header class="office-header">
+            <p>THE DEPARTMENT OF COLEEN AFFAIRS™</p>
+            <span>An institution of questionable authority.</span>
+        </header>
+
+        <!-- MAIN RECEPTION -->
+        <main id="reception">
+
+            <div class="welcome-card">
+
+                <p class="eyebrow">
+                    OFFICIAL VISITOR REGISTRATION
+                </p>
+
+                <h1>
+                    Welcome,<br>
+                    Miss Coleen.
+                </h1>
+
+                <p class="intro">
+                    Your presence has been reported to improve
+                    the atmosphere around here.
+                </p>
+
+                <div class="official-stamp">
+                    APPROVED<br>
+                    BY Mr.Raihan 
+                </div>
+
+                <button id="enterOffice">
+                    ENTER THE FACILITY →
+                </button>
+
+                <p class="small-note">
+                    No appointment required. Seriously.
+                </p>
+
+            </div>
+
+        </main>
+
+      
+<!-- OFFICE DASHBOARD -->
+<section id="dashboard" class="hidden">
+
+    <div class="dashboard-heading">
+        <div>
+            <p class="eyebrow">INTERNAL OFFICE DIRECTORY</p>
+            <h2>Office Lobby.</h2>
+            <p class="intro">
+                Please select a department.
+                The management apologizes for the lack of staff.
+            </p>
+        </div>
+
+        <div class="office-status">
+            <span class="status-dot"></span>
+            OFFICE OPEN
+        </div>
+    </div>
+
+    <!-- DIRECTOR PROFILE -->
+    <div class="director-card">
+        <div class="director-icon">👨🏻‍💼</div>
+
+        <div>
+            <p class="eyebrow">CURRENTLY ON DUTY</p>
+            <h3>The Director</h3>
+            <p>
+                Qualifications: unconditional love. stupidly in love</u>.<br>
+                Employees supervised: 0.<br>
+                Dedication: suspiciously high.
+            </p>
+        </div>
+    </div>
+
+    <!-- DEPARTMENTS -->
+    <div class="department-heading">
+        <h3>Available Departments</h3>
+        <span>SELECT A FOLDER ↓</span>
+    </div>
+
+    <div class="department-grid">
+
+        <button class="department-card" data-department="nonsense">
+            <span class="folder-icon">📁</span>
+            <span class="folder-number">DEPT. 001</span>
+            <strong>Department of Nonsense</strong>
+            <small>Officially unserious business.</small>
+            <span class="folder-arrow">↗</span>
+        </button>
+
+        <button class="department-card" data-department="comfort">
+            <span class="folder-icon">📁</span>
+            <span class="folder-number">DEPT. 002</span>
+            <strong>Emotional Support Division</strong>
+            <small>For days that need a little softness.</small>
+            <span class="folder-arrow">↗</span>
+        </button>
+
+        <button class="department-card" data-department="archives">
+            <span class="folder-icon">📁</span>
+            <span class="folder-number">DEPT. 003</span>
+            <strong>The Archives</strong>
+            <small>Things worth keeping.</small>
+            <span class="folder-arrow">↗</span>
+        </button>
+
+        <button class="department-card" data-department="goodnews">
+            <span class="folder-icon">📁</span>
+            <span class="folder-number">DEPT. 004</span>
+            <strong>Office of Good News</strong>
+            <small>Unexpectedly positive reports.</small>
+            <span class="folder-arrow">↗</span>
+        </button>
+
+        <button class="department-card" data-department="afterhours">
+            <span class="folder-icon">📁</span>
+            <span class="folder-number">DEPT. 005</span>
+            <strong>After-Hours Office</strong>
+            <small>Open whenever you need a quiet moment.</small>
+            <span class="folder-arrow">↗</span>
+        </button>
+
+        <button class="department-card" data-department="suggestions">
+            <span class="folder-icon">📁</span>
+            <span class="folder-number">DEPT. 006</span>
+            <strong>Suggestion Department</strong>
+            <small>Management accepts absolutely no criticism.</small>
+            <span class="folder-arrow">↗</span>
+        </button>
+
+    </div>
+
+    
+<!-- NOTICE BOARD -->
+<div class="notice-board">
+    <p class="eyebrow" id="memoNumber">
+        NOTICE BOARD — MEMO #001
+    </p>
+
+    <h3 id="memoTitle">Important Office Announcement</h3>
+
+    <p id="memoMessage">
+        Management would like to remind Miss Coleen
+        that she is not required to be productive,
+        cheerful, or impressive every single day.
+    </p>
+
+    <p class="notice-signature" id="memoSignature">
+        — The Director (also the entire staff)
+    </p>
+
+    <button id="newMemo" class="memo-button">
+        REQUEST ANOTHER MEMO ↻
+    </button>
+</div>
+
+    <div class="notice-board">
+        <p class="eyebrow">NOTICE BOARD — MEMO #001</p>
+
+        <h3>Important Office Announcement</h3>
+
+        <p>
+            Management would like to remind Miss Coleen
+            that she is not required to be productive,
+            cheerful, or impressive every single day.
+        </p>
+
+        <p class="notice-signature">
+            — The Director (also the entire staff)
+        </p>
+    </div>
+
+</section>
+
+<!-- DEPARTMENT VIEW -->
+<section id="departmentView" class="hidden">
+
+    <button id="backToOffice" class="back-button">
+        ← BACK TO OFFICE
+    </button>
+
+    <div class="department-page">
+
+        <p class="eyebrow" id="departmentNumber">
+            DEPARTMENT FILE
+        </p>
+
+        <h2 id="departmentTitle">Department Name</h2>
+
+        <p id="departmentDescription" class="intro">
+            Department description.
+        </p>
+
+        <div class="department-content" id="departmentContent">
+        </div>
+
+    </div>
+
+</section>
+
+
+        <footer>
+            <p>
+                © THE DEPARTMENT OF COLEEN AFFAIRS™
+            </p>
+            <p>
+                Operated by one boy with questionable qualifications.
+            </p>
+        </footer>
+
+    </div>
+
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
